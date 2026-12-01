@@ -47,7 +47,8 @@ import (
   // "codingPractice/randomNumbers"
   // "codingPractice/numberParsing"
   // "codingPractice/urlParsing"
-  "codingPractice/hashing"
+  // "codingPractice/hashing"
+  "codingPractice/goEncoding"
 )
 
 func main(){
@@ -156,5 +157,6 @@ func main(){
   // randomNumbers.RandomNumbersCaller()
   // numberParsing.NumberParsingCaller()
   // urlParsing.UrlParsingCaller()
-  hashing.HashingCaller()
+  // hashing.HashingCaller()
+  goEncoding.EncodingCaller()
 }
