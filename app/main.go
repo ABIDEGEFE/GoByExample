@@ -48,7 +48,8 @@ import (
   // "codingPractice/numberParsing"
   // "codingPractice/urlParsing"
   // "codingPractice/hashing"
-  "codingPractice/goEncoding"
+  // "codingPractice/goEncoding"
+  "codingPractice/readingFile"
 )
 
 func main(){
@@ -158,5 +159,7 @@ func main(){
   // numberParsing.NumberParsingCaller()
   // urlParsing.UrlParsingCaller()
   // hashing.HashingCaller()
-  goEncoding.EncodingCaller()
+  // goEncoding.EncodingCaller()
+
+  readingFile.ReadingFileCaller()
 }
