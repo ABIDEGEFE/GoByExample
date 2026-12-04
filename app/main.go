@@ -51,7 +51,8 @@ import (
   // "codingPractice/goEncoding"
   // "codingPractice/readingFile"
   // "codingPractice/writingFile"
-  "codingPractice/lineFilter"
+  // "codingPractice/lineFilter"
+  "codingPractice/goFilepath"
 )
 
 func main(){
@@ -167,5 +168,6 @@ func main(){
 
   // writingFile.WritingFileCaller()
 
-  lineFilter.LineFilterCaller()
+  // lineFilter.LineFilterCaller()
+  goFilepath.FilePathCaller()
 }
