@@ -50,7 +50,8 @@ import (
   // "codingPractice/hashing"
   // "codingPractice/goEncoding"
   // "codingPractice/readingFile"
-  "codingPractice/writingFile"
+  // "codingPractice/writingFile"
+  "codingPractice/lineFilter"
 )
 
 func main(){
@@ -164,5 +165,7 @@ func main(){
 
   // readingFile.ReadingFileCaller()
 
-  writingFile.WritingFileCaller()
+  // writingFile.WritingFileCaller()
+
+  lineFilter.LineFilterCaller()
 }
