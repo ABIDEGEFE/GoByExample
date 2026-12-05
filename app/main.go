@@ -52,7 +52,8 @@ import (
   // "codingPractice/readingFile"
   // "codingPractice/writingFile"
   // "codingPractice/lineFilter"
-  "codingPractice/goFilepath"
+  // "codingPractice/goFilepath"
+  "codingPractice/directories"
 )
 
 func main(){
@@ -169,5 +170,7 @@ func main(){
   // writingFile.WritingFileCaller()
 
   // lineFilter.LineFilterCaller()
-  goFilepath.FilePathCaller()
+  // goFilepath.FilePathCaller()
+
+  directories.DirectoryCaller()
 }
