@@ -54,7 +54,8 @@ import (
   // "codingPractice/lineFilter"
   // "codingPractice/goFilepath"
   // "codingPractice/directories"
-  "codingPractice/tempContent"
+  // "codingPractice/tempContent"
+  "codingPractice/embedDirective"
 )
 
 func main(){
@@ -174,5 +175,7 @@ func main(){
   // goFilepath.FilePathCaller()
 
   // directories.DirectoryCaller()
-  tempContent.TempContentCaller()
+  // tempContent.TempContentCaller()
+
+  embedDirective.EmbedDirectiveCaller()
 }
