@@ -55,7 +55,8 @@ import (
   // "codingPractice/goFilepath"
   // "codingPractice/directories"
   // "codingPractice/tempContent"
-  "codingPractice/embedDirective"
+  // "codingPractice/embedDirective"
+  "codingPractice/testingBenchmarking"
 )
 
 func main(){
@@ -177,5 +178,6 @@ func main(){
   // directories.DirectoryCaller()
   // tempContent.TempContentCaller()
 
-  embedDirective.EmbedDirectiveCaller()
+  // embedDirective.EmbedDirectiveCaller()
+  testingBenchmarking.GoTestingBenchmarking()
 }
