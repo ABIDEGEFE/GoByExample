@@ -56,7 +56,11 @@ import (
   // "codingPractice/directories"
   // "codingPractice/tempContent"
   // "codingPractice/embedDirective"
-  "codingPractice/testingBenchmarking"
+  // "codingPractice/testingBenchmarking"
+  // "codingPractice/commandLineArgument"
+  // "codingPractice/commandLineFlag"
+  // "codingPractice/subcommand"
+  "codingPractice/simpleScenario"
 )
 
 func main(){
@@ -179,5 +183,14 @@ func main(){
   // tempContent.TempContentCaller()
 
   // embedDirective.EmbedDirectiveCaller()
-  testingBenchmarking.GoTestingBenchmarking()
+  // testingBenchmarking.GoTestingBenchmarking()
+
+  // commandLineArgument.CommandLineArgumentCaller()
+
+  // commandLineFlag.CommandLineFlagCaller()
+
+  // subcommand.SubcommandCaller()
+
+  simpleScenario.SimpleScenarioCaller()
+
 }
