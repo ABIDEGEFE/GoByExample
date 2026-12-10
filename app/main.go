@@ -61,7 +61,8 @@ import (
   // "codingPractice/commandLineFlag"
   // "codingPractice/subcommand"
   // "codingPractice/simpleScenario"
-  "codingPractice/envVar"
+  // "codingPractice/envVar"
+  "codingPractice/goLog"
 )
 
 func main(){
@@ -194,6 +195,7 @@ func main(){
 
   // simpleScenario.SimpleScenarioCaller()
 
-  envVar.EnvVarCaller()
+  // envVar.EnvVarCaller()
+  goLog.GoLogCaller()
 
 }
