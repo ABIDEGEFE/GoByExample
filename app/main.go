@@ -62,7 +62,8 @@ import (
   // "codingPractice/subcommand"
   // "codingPractice/simpleScenario"
   // "codingPractice/envVar"
-  "codingPractice/goLog"
+  // "codingPractice/goLog"
+  "codingPractice/httpclient"
 )
 
 func main(){
@@ -196,6 +197,6 @@ func main(){
   // simpleScenario.SimpleScenarioCaller()
 
   // envVar.EnvVarCaller()
-  goLog.GoLogCaller()
-
+  // goLog.GoLogCaller()
+  httpclient.HttpclientCaller()
 }
