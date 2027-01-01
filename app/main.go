@@ -63,8 +63,9 @@ import (
   // "codingPractice/simpleScenario"
   // "codingPractice/envVar"
   // "codingPractice/goLog"
-  "codingPractice/httpclient"
+  // "codingPractice/httpclient"
   // "codingPractice/httpserver"
+  "codingPractice/tcpserver"
 )
 
 func main(){
@@ -199,6 +200,8 @@ func main(){
 
   // envVar.EnvVarCaller()
   // goLog.GoLogCaller()
-  httpclient.HttpclientCaller()
+  // httpclient.HttpclientCaller()
   // httpserver.HttpServerCallerStart()
+
+  tcpserver.TCPServerCaller()
 }
